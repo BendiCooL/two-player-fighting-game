@@ -1,0 +1,44 @@
+/* Ember Clash — page chrome around the arena canvas. */
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #14091f;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Trebuchet MS", Verdana, sans-serif;
+  color: #e8dcc8;
+}
+
+.stage {
+  width: min(1280px, 100vw);
+  padding: 12px;
+  text-align: center;
+}
+
+canvas {
+  width: 100%;
+  height: auto;
+  display: block;
+  border: 3px solid #5a2d1e;
+  border-radius: 10px;
+  box-shadow: 0 0 42px rgba(255, 110, 40, 0.28), 0 12px 40px rgba(0, 0, 0, 0.6);
+  background: #241233;
+  image-rendering: auto;
+}
+
+.help {
+  margin: 12px 4px 0;
+  font-size: 14px;
+  line-height: 1.55;
+  letter-spacing: 0.02em;
+  color: #cbb894;
+}
+
+.help strong { color: #ffd9a0; }

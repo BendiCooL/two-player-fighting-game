@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ember Clash — Two-Player Fighting Game</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="stage">
+  <canvas id="game" width="960" height="540" aria-label="Ember Clash fighting arena"></canvas>
+  <p class="help">
+    <strong>P1 Kira</strong> — A/D move &middot; W jump &middot; S block &middot; F punch &middot; G kick &middot; H ember bolt
+    &nbsp;|&nbsp;
+    <strong>P2 Bram</strong> — &larr;/&rarr; move &middot; &uarr; jump &middot; &darr; block &middot; , punch &middot; . kick &middot; / ember bolt
+    &nbsp;|&nbsp; Enter start &middot; R rematch &middot; M mute
+  </p>
+  <p class="help">Best of 3 rounds — first to 2 round wins takes the duel.</p>
+</main>
+<script type="module" src="game.js"></script>
+</body>
+</html>
